@@ -1,0 +1,12 @@
+{
+  "version": "1.8.2612.1",
+  "released": "2026-12-03",
+  "tag": "CO-v1.8.2612.1",
+  "assetName": "TAS-CO-1.8.2612.1.zip.enc",
+  "rollbackAllowed": true,
+  "installStrategy": "extract-and-swap",
+  "sha256": "20C5A4E05676C58D6945CB454B6C6642B86F91F03D0D5F42ABCEA15E41C9DB1E",
+  "assetUrl": "https://raw.githubusercontent.com/cicesp/Company-Product-Updates/main/TAS-CO/artifacts/TAS-CO-1.8.2612.1.zip.enc",
+  "repoName": "TAS-CO",
+  "org": "cicesp"
+}
