@@ -1,5 +1,5 @@
 {
-  "Latest": "1.8.2612.1",
+  "Latest": "1.8.2612.2",
   "Versions": [
     {
       "Version": "1.2.2601",
@@ -44,6 +44,10 @@
     {
       "Version": "1.8.2612.1",
       "Manifest": "https://raw.githubusercontent.com/cicesp/Company-Product-Updates/main/TAS-CO/manifests/1.8.2612.1.json"
+    },
+    {
+      "Version": "1.8.2612.2",
+      "Manifest": "https://raw.githubusercontent.com/cicesp/Company-Product-Updates/main/TAS-CO/manifests/1.8.2612.2.json"
     }
   ]
 }
