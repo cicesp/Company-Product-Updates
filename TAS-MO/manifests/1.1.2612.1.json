@@ -1,0 +1,12 @@
+{
+  "version": "1.1.2612.1",
+  "released": "2026-12-11",
+  "tag": "MO-v1.1.2612.1",
+  "assetName": "TAS-MO-1.1.2612.1.zip.enc",
+  "rollbackAllowed": true,
+  "installStrategy": "extract-and-swap",
+  "sha256": "89CDACA65365778EA25294E25891B878DEF2F4AE17008A89FD9C2E26DDA84353",
+  "assetUrl": "https://raw.githubusercontent.com/cicesp/Company-Product-Updates/main/TAS-MO/artifacts/TAS-MO-1.1.2612.1.zip.enc",
+  "repoName": "TAS-MO",
+  "org": "cicesp"
+}
