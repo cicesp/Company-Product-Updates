@@ -1,0 +1,12 @@
+{
+  "version": "4.16.2612.3",
+  "released": "2026-12-27",
+  "tag": "KS-v4.16.2612.3",
+  "assetName": "TAS-KS-4.16.2612.3.zip.enc",
+  "rollbackAllowed": true,
+  "installStrategy": "extract-and-swap",
+  "sha256": "934F25E78122CC1CD49219EBDDD0734149285B6B64EC9BCE5215BB40DEFE0EEF",
+  "assetUrl": "https://raw.githubusercontent.com/cicesp/Company-Product-Updates/main/TAS-KS/artifacts/TAS-KS-4.16.2612.3.zip.enc",
+  "repoName": "TAS-KS",
+  "org": "cicesp"
+}
