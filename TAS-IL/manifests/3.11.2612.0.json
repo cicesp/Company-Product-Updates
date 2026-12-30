@@ -1,0 +1,12 @@
+{
+  "version": "3.11.2612.0",
+  "released": "2026-12-30",
+  "tag": "IL-v3.11.2612.0",
+  "assetName": "TAS-IL-3.11.2612.0.zip.enc",
+  "rollbackAllowed": true,
+  "installStrategy": "extract-and-swap",
+  "sha256": "4849E91DCDEBABC7DCE31F16DC6AE0B28A13875C42FF7A73318AAD61575D8831",
+  "assetUrl": "https://raw.githubusercontent.com/cicesp/Company-Product-Updates/main/TAS-IL/artifacts/TAS-IL-3.11.2612.0.zip.enc",
+  "repoName": "TAS-IL",
+  "org": "cicesp"
+}
